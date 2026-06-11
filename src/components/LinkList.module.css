@@ -1,0 +1,35 @@
+.list { display: flex; flex-direction: column; gap: 8px; }
+.item {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 14px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+.info { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.code { font-size: 14px; font-weight: 500; color: #2563eb; text-decoration: none; }
+.code:hover { text-decoration: underline; }
+.original {
+  font-size: 12px;
+  color: #9ca3af;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+.clicks { font-size: 12px; color: #6b7280; min-width: 52px; text-align: right; }
+.copyBtn, .deleteBtn {
+  padding: 5px 12px;
+  font-size: 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  border: 1px solid #d1d5db;
+  background: white;
+}
+.copyBtn:hover { background: #f3f4f6; }
+.deleteBtn { color: #dc2626; border-color: #fca5a5; }
+.deleteBtn:hover { background: #fef2f2; }
+.empty { color: #9ca3af; font-size: 14px; text-align: center; padding: 40px 0; }

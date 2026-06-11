@@ -1,0 +1,9 @@
+.app {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+.header { margin-bottom: 32px; }
+.header h1 { font-size: 28px; font-weight: 700; color: #2563eb; }
+.header p { color: #6b7280; margin-top: 4px; font-size: 14px; }
+.main { display: flex; flex-direction: column; gap: 24px; }
